@@ -63,3 +63,9 @@
   link_text: "hexagon"
   url: "https://hexagonmath.org/2612.01038v1"
   result: "No CW(155,100) and other pq orders"
+
+- date: "2026-12-03"
+  author: "Mohit Dutta"
+  link_text: ""
+  url: ""
+  result: "No CW(155,100)"
