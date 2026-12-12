@@ -29,6 +29,12 @@
   result: "New difference set construction for v = 96, k = 20, λ = 4."
 
 - date: "2026-12-09"
+  author: "Lee Robinson"
+  link_text: ""
+  url: ""
+  result: "No CW(n,100) with n=115,235,245,365,445"
+
+- date: "2026-12-09"
   author: "J. Doe"
   link_text: "github"
   url: "https://github.com/dmgordo/repo"
