@@ -75,3 +75,9 @@
   link_text: ""
   url: ""
   result: "Existence of Cyclic SDS(39,30,3), SDS(42,18,2), SDS(155,130,5), SDS(399,350,7)"
+
+- date: "2026-11-23"
+  author: "Théo Nicolas Sitjar"
+  link_text: ""
+  url: ""
+  result: "Existence of CW(342,49) and CW(q^3-1,q^2) for all odd q"
