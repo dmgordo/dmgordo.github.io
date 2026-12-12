@@ -39,3 +39,9 @@
   link_text: ""
   url: ""
   result: "Unpublished bound verified via local search."
+
+- date: "2026-12-05"
+  author: "Mohit Dutta"
+  link_text: "hexagon"
+  url: "https://hexagonmath.org/2612.01038v1"
+  result: "No CW(155,100) and other pq orders"
