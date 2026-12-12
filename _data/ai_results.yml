@@ -69,3 +69,9 @@
   link_text: ""
   url: ""
   result: "No CW(155,100)"
+
+- date: "2026-11-27"
+  author: "Jérémy Dauger"
+  link_text: ""
+  url: ""
+  result: "Existence of Cyclic SDS(39,30,3), SDS(42,18,2), SDS(155,130,5), SDS(399,350,7)"
