@@ -52,6 +52,12 @@
   url: ""
   result: "Unpublished bound verified via local search."
 
+- date: "2026-12-06"
+  author: "Feng Kang, Schmidt and Xiang"
+  link_text: "arXiv"
+  url: "https://arxiv.org/pdf/2612.09665v1"
+  result: "The Multiplier Conjecture is false"
+
 - date: "2026-12-05"
   author: "Lee Robinson"
   link_text: ""
