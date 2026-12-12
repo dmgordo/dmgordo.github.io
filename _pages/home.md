@@ -23,6 +23,12 @@ emails with new AI-aided results, especially on circulant weighing matrices and
 signed difference sets.  By December they were coming almost daily.  I'll 
 keep track of the improvements here, and update the repos once in a while.
 
+Most of the results may not be widely known, but at the start of December there
+was a bombshell: two papers came out within days of each other, disproving
+the Multiplier Conjecture!  The smallest example is a $(765,192,48)$ difference
+set in $C_3 \times C_{255}$, for which $2$ is not a multiplier.  This and other
+examples have been put in the database.
+
 
 ## Recent AI Results
 
