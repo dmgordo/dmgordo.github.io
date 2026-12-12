@@ -4,6 +4,12 @@
   url: ""
   result: "No CW(182,100), CW(273,100) or CW(364,100)"
 
+- date: "2026-12-09"
+  author: "Lee Robinson"
+  link_text: ""
+  url: ""
+  result: "No CW(n,100) with n=115,235,245,365,445"
+
 - date: "2026-12-05"
   author: "Mohit Dutta"
   link_text: "hexagon"
