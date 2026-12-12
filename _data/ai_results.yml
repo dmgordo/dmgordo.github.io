@@ -64,6 +64,12 @@
   url: "https://hexagonmath.org/2612.01038v1"
   result: "No CW(155,100) and other pq orders"
 
+- date: "2026-12-04"
+  author: "Lukas Kölsch"
+  link_text: "arXiv"
+  url: "https://arxiv.org/pdf/2612.07668v1"
+  result: "The Multiplier Conjecture is false"
+
 - date: "2026-12-03"
   author: "Mohit Dutta"
   link_text: ""
