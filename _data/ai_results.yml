@@ -39,3 +39,9 @@
   link_text: "hexagon"
   url: "https://hexagonmath.org/2612.01038v1"
   result: "No CW(155,100) and other pq orders"
+
+- date: "2026-12-04"
+  author: "Addison Johnson"
+  link_text: "link"
+  url: "https://doi.org/10.5281/zenodo.24543367"
+  result: "Hundreds of new signed difference sets"
