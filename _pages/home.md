@@ -3,7 +3,7 @@ layout: single
 permalink: /
 title: "Dan Gordon"
 author_profile: true
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-10
 ---
 
 I am an emeritus researcher at the Center for Communications Research--La
@@ -21,7 +21,8 @@ combinatorial object, and a link to the permanent data repository.
 I had planned to freeze the databases, but in late 2026 I started getting
 emails with new AI-aided results, especially on circulant weighing matrices and
 signed difference sets.  By December they were coming almost daily.  I'll 
-keep track of the improvements here, and update the repos once in a while.
+keep track of the improvements here, and update the repos once in a while
+(except for covering designs; that will not be updated).
 
 Most of the results may not be widely known, but at the start of December there
 was a bombshell: two papers came out within days of each other, disproving
