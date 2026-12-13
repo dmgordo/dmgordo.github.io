@@ -30,31 +30,31 @@ set in $C_3 \times C_{255}$, for which $2$ is not a multiplier.  This and other
 examples have been put in the database.
 
 
-## Recent AI Results
+## Recent results impacting the datasets
 
 <table>
   <thead>
     <tr>
-      <th style="width: 115px; white-space: nowrap;">Date</th>
-      <th style="width: 28%;">Result</th>
-      <th>Description</th>
+      <th style="width: 110px; white-space: nowrap;">Date</th>
+      <th style="width: 18%;">Author</th>
+      <th style="width: 90px; white-space: nowrap;">Link</th>
+      <th>Result</th>
     </tr>
   </thead>
   <tbody>
     {% for item in site.data.ai_results limit:5 %}
     <tr>
       <td style="white-space: nowrap;">{{ item.date }}</td>
-      <td>
+      <td>{{ item.author }}</td>
+      <td style="white-space: nowrap;">
         {% if item.url and item.url != "" %}
-          <a href="{{ item.url }}">{{ item.title }}</a>
-        {% else %}
-          {{ item.title }}
+          <a href="{{ item.url }}">{{ item.link_text | default: "link" }}</a>
         {% endif %}
       </td>
-      <td>{{ item.description }}</td>
+      <td>{{ item.result }}</td>
     </tr>
     {% endfor %}
   </tbody>
 </table>
 
-<p><a href="/AI_Results/">View all AI results &rarr;</a></p>
+<p><a href="/AI_Results/">View all results &rarr;</a></p>

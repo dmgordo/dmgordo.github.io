@@ -5,6 +5,12 @@
   result: "Numerous Signed Difference Set Results"
 
 - date: "2026-12-10"
+  author: "Robert Zachary"
+  link_text: "github"
+  url: "https://github.com/curiosityz/math-coverings/"
+  result: "C(33,10,3)<=65"
+
+- date: "2026-12-10"
   author: "Josh Sims"
   link_text: ""
   url: ""
