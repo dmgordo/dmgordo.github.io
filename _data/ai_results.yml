@@ -23,6 +23,12 @@
   result: "No CW(n,100) with n=115,235,245,365,445"
 
 - date: "2026-12-05"
+  author: "Lee Robinson"
+  link_text: ""
+  url: ""
+  result: "No CW(155,100), CW(355,100), or CW(395,100)"
+
+- date: "2026-12-05"
   author: "Mohit Dutta"
   link_text: "hexagon"
   url: "https://hexagonmath.org/2612.01038v1"
