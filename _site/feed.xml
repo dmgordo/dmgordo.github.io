@@ -1,1 +1,179 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://dmgordo.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://dmgordo.github.io/" rel="alternate" type="text/html" /><updated>2025-12-23T19:47:54+00:00</updated><id>https://dmgordo.github.io/feed.xml</id><title type="html">LJCR</title><subtitle>Your Name&apos;s academic portfolio</subtitle><author><name>Dan Gordon</name><email>dmgordo@gmail.com</email></author></feed>
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>LJCR — AI Results</title>
+  <link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="http://localhost:4000/AI_Results/" rel="alternate" type="text/html"/>
+  <updated>2026-12-12T00:00:00+00:00</updated>
+  <id>http://localhost:4000/AI_Results/</id>
+
+  
+  
+  <entry>
+    <title>MathMine — 2026-12-12</title>
+    <link href="http://localhost:4000/AI_Results/#2026-12-12-1" rel="alternate" type="text/html"/>
+    <id>http://localhost:4000/AI_Results/#2026-12-12-1</id>
+    <updated>2026-12-12T00:00:00+00:00</updated>
+    <published>2026-12-12T00:00:00+00:00</published>
+    <author>
+      <name>MathMine</name>
+    </author>
+    <summary type="html">701 new signed difference sets</summary>
+  </entry>
+  
+  
+  <entry>
+    <title>David Schneider (github) — 2026-12-12</title>
+    <link href="https://github.com/qedavid/solverz/tree/main/problems/signed-difference-sets" rel="alternate" type="text/html"/>
+    <id>https://github.com/qedavid/solverz/tree/main/problems/signed-difference-sets</id>
+    <updated>2026-12-12T00:00:00+00:00</updated>
+    <published>2026-12-12T00:00:00+00:00</published>
+    <author>
+      <name>David Schneider</name>
+    </author>
+    <summary type="html">Numerous signed difference Set results</summary>
+  </entry>
+  
+  
+  <entry>
+    <title>Josh Sims — 2026-12-10</title>
+    <link href="http://localhost:4000/AI_Results/#2026-12-10-3" rel="alternate" type="text/html"/>
+    <id>http://localhost:4000/AI_Results/#2026-12-10-3</id>
+    <updated>2026-12-10T00:00:00+00:00</updated>
+    <published>2026-12-10T00:00:00+00:00</published>
+    <author>
+      <name>Josh Sims</name>
+    </author>
+    <summary type="html">No CW(182,100), CW(273,100) or CW(364,100)</summary>
+  </entry>
+  
+  
+  <entry>
+    <title>Robert Zachary (github) — 2026-12-10</title>
+    <link href="https://github.com/curiosityz/math-coverings/" rel="alternate" type="text/html"/>
+    <id>https://github.com/curiosityz/math-coverings/</id>
+    <updated>2026-12-10T00:00:00+00:00</updated>
+    <published>2026-12-10T00:00:00+00:00</published>
+    <author>
+      <name>Robert Zachary</name>
+    </author>
+    <summary type="html">C(33,10,3)&lt;=65</summary>
+  </entry>
+  
+  
+  <entry>
+    <title>Lee Robinson — 2026-12-09</title>
+    <link href="http://localhost:4000/AI_Results/#2026-12-09-5" rel="alternate" type="text/html"/>
+    <id>http://localhost:4000/AI_Results/#2026-12-09-5</id>
+    <updated>2026-12-09T00:00:00+00:00</updated>
+    <published>2026-12-09T00:00:00+00:00</published>
+    <author>
+      <name>Lee Robinson</name>
+    </author>
+    <summary type="html">No CW(n,100) with n=115,235,245,365,445</summary>
+  </entry>
+  
+  
+  <entry>
+    <title>Feng Kang, Schmidt and Xiang (arXiv) — 2026-12-06</title>
+    <link href="https://arxiv.org/pdf/2612.09665v1" rel="alternate" type="text/html"/>
+    <id>https://arxiv.org/pdf/2612.09665v1</id>
+    <updated>2026-12-06T00:00:00+00:00</updated>
+    <published>2026-12-06T00:00:00+00:00</published>
+    <author>
+      <name>Feng Kang, Schmidt and Xiang</name>
+    </author>
+    <summary type="html">The Multiplier Conjecture is false(!) and new difference sets</summary>
+  </entry>
+  
+  
+  <entry>
+    <title>Lee Robinson — 2026-12-05</title>
+    <link href="http://localhost:4000/AI_Results/#2026-12-05-7" rel="alternate" type="text/html"/>
+    <id>http://localhost:4000/AI_Results/#2026-12-05-7</id>
+    <updated>2026-12-05T00:00:00+00:00</updated>
+    <published>2026-12-05T00:00:00+00:00</published>
+    <author>
+      <name>Lee Robinson</name>
+    </author>
+    <summary type="html">No CW(155,100), CW(355,100), or CW(395,100)</summary>
+  </entry>
+  
+  
+  <entry>
+    <title>Mohit Dutta (hexagon) — 2026-12-05</title>
+    <link href="https://hexagonmath.org/2612.01038v1" rel="alternate" type="text/html"/>
+    <id>https://hexagonmath.org/2612.01038v1</id>
+    <updated>2026-12-05T00:00:00+00:00</updated>
+    <published>2026-12-05T00:00:00+00:00</published>
+    <author>
+      <name>Mohit Dutta</name>
+    </author>
+    <summary type="html">No CW(155,100) and other pq orders</summary>
+  </entry>
+  
+  
+  <entry>
+    <title>Lukas Kölsch (arXiv) — 2026-12-04</title>
+    <link href="https://arxiv.org/pdf/2612.07668v1" rel="alternate" type="text/html"/>
+    <id>https://arxiv.org/pdf/2612.07668v1</id>
+    <updated>2026-12-04T00:00:00+00:00</updated>
+    <published>2026-12-04T00:00:00+00:00</published>
+    <author>
+      <name>Lukas Kölsch</name>
+    </author>
+    <summary type="html">The Multiplier Conjecture is false(!) and new difference sets</summary>
+  </entry>
+  
+  
+  <entry>
+    <title>Shreyan Hande (hexagon) — 2026-12-03</title>
+    <link href="https://hexagonmath.org/2612.00998v1" rel="alternate" type="text/html"/>
+    <id>https://hexagonmath.org/2612.00998v1</id>
+    <updated>2026-12-03T00:00:00+00:00</updated>
+    <published>2026-12-03T00:00:00+00:00</published>
+    <author>
+      <name>Shreyan Hande</name>
+    </author>
+    <summary type="html">Uniqueness of cyclic projective planes of order m^2 for many prime powers m</summary>
+  </entry>
+  
+  
+  <entry>
+    <title>Mohit Dutta — 2026-12-03</title>
+    <link href="http://localhost:4000/AI_Results/#2026-12-03-11" rel="alternate" type="text/html"/>
+    <id>http://localhost:4000/AI_Results/#2026-12-03-11</id>
+    <updated>2026-12-03T00:00:00+00:00</updated>
+    <published>2026-12-03T00:00:00+00:00</published>
+    <author>
+      <name>Mohit Dutta</name>
+    </author>
+    <summary type="html">No CW(155,100)</summary>
+  </entry>
+  
+  
+  <entry>
+    <title>Jérémy Dauger — 2026-11-27</title>
+    <link href="http://localhost:4000/AI_Results/#2026-11-27-12" rel="alternate" type="text/html"/>
+    <id>http://localhost:4000/AI_Results/#2026-11-27-12</id>
+    <updated>2026-11-27T00:00:00+00:00</updated>
+    <published>2026-11-27T00:00:00+00:00</published>
+    <author>
+      <name>Jérémy Dauger</name>
+    </author>
+    <summary type="html">Existence of cyclic SDS(39,30,3), SDS(42,18,2), SDS(155,130,5), SDS(399,350,7)</summary>
+  </entry>
+  
+  
+  <entry>
+    <title>Théo Nicolas Sitjar — 2026-11-23</title>
+    <link href="http://localhost:4000/AI_Results/#2026-11-23-13" rel="alternate" type="text/html"/>
+    <id>http://localhost:4000/AI_Results/#2026-11-23-13</id>
+    <updated>2026-11-23T00:00:00+00:00</updated>
+    <published>2026-11-23T00:00:00+00:00</published>
+    <author>
+      <name>Théo Nicolas Sitjar</name>
+    </author>
+    <summary type="html">Existence of CW(342,49) and CW(q^3-1,q^2) for all odd q</summary>
+  </entry>
+  
+</feed>

@@ -25,6 +25,9 @@ main:
       - title: "Circulant Weighing Matrices"
         url: /circulant-weighing-matrices/
 
+  - title: "AI Results"
+    url: /AI_Results/
+
   - title: "Publications"
     url: /publications/
 

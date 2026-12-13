@@ -1,0 +1,26 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>{{ site.title | default: "Dan Gordon" | xml_escape }} — AI Results</title>
+  <link href="{{ '/feed.xml' | absolute_url }}" rel="self" type="application/atom+xml"/>
+  <link href="{{ '/AI_Results/' | absolute_url }}" rel="alternate" type="text/html"/>
+  <updated>{% if site.data.ai_results.first.date %}{{ site.data.ai_results.first.date | date_to_xmlschema }}{% else %}{{ site.time | date_to_xmlschema }}{% endif %}</updated>
+  <id>{{ '/AI_Results/' | absolute_url }}</id>
+
+  {% for item in site.data.ai_results limit:25 %}
+  {% capture entry_url %}{% if item.url and item.url != "" %}{{ item.url | absolute_url }}{% else %}{{ '/AI_Results/' | absolute_url }}#{{ item.date }}-{{ forloop.index }}{% endif %}{% endcapture %}
+  <entry>
+    <title>{{ item.author | xml_escape }}{% if item.link_text and item.link_text != "" %} ({{ item.link_text | xml_escape }}){% endif %} — {{ item.date }}</title>
+    <link href="{{ entry_url | xml_escape }}" rel="alternate" type="text/html"/>
+    <id>{{ entry_url | xml_escape }}</id>
+    <updated>{{ item.date | date_to_xmlschema }}</updated>
+    <published>{{ item.date | date_to_xmlschema }}</published>
+    <author>
+      <name>{{ item.author | default: "Dan Gordon" | xml_escape }}</name>
+    </author>
+    <summary type="html">{{ item.result | xml_escape }}</summary>
+  </entry>
+  {% endfor %}
+</feed>
