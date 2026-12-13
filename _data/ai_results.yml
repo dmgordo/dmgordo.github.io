@@ -28,6 +28,12 @@
   url: ""
   result: "No CW(n,100) with n=115,235,245,365,445"
 
+- date: "2026-12-06"
+  author: "Feng Kang, Schmidt and Xiang"
+  link_text: "arXiv"
+  url: "https://arxiv.org/pdf/2612.09665v1"
+  result: "The Multiplier Conjecture is false(!) and new difference sets"
+
 - date: "2026-12-05"
   author: "Lee Robinson"
   link_text: ""
