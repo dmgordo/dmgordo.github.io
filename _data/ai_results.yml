@@ -15,3 +15,9 @@
   link_text: "github"
   url: "https://github.com/curiosityz/math-coverings/"
   result: "C(33,10,3)<=65"
+
+- date: "2026-12-05"
+  author: "Mohit Dutta"
+  link_text: "hexagon"
+  url: "https://hexagonmath.org/2612.01038v1"
+  result: "No CW(155,100) and other pq orders"
