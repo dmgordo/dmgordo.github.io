@@ -45,3 +45,9 @@
   link_text: "zenodo"
   url: "https://doi.org/10.5281/zenodo.24543367"
   result: "Over 700 new signed difference sets"
+
+- date: "2026-12-03"
+  author: "Mohit Dutta"
+  link_text: ""
+  url: ""
+  result: "No CW(155,100)"
