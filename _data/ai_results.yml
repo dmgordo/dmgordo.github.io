@@ -10,6 +10,12 @@
   url: "https://github.com/curiosityz/math-coverings/"
   result: "C(33,10,3)<=65"
 
+- date: "2026-12-09"
+  author: "Lee Robinson"
+  link_text: ""
+  url: ""
+  result: "No CW(n,100) with n=115,235,245,365,445"
+
 - date: "2026-12-05"
   author: "Mohit Dutta"
   link_text: "hexagon"
