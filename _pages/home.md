@@ -30,6 +30,12 @@ the Multiplier Conjecture!  The smallest example is a $(765,192,48)$ difference
 set in $C_3 \times C_{255}$, for which $2$ is not a multiplier.  This and other
 examples have been put in the database.
 
+NOTE: The datasets released after December 1, 2026 have not been fully vetted.
+All the difference sets, signed difference sets, and circulant weighing
+matrices provided have been tested, but I have received thousands of new "No" or
+"All" results, many of them with Lean proofs, and I am not in a position to
+check them all.
+
 
 ## Recent results impacting the datasets
 
