@@ -45,7 +45,7 @@ and signed difference sets. The earlier tables extended some product constructio
 without the required coprimality conditions. These revised lists exclude the previously claimed
 $CW(182,144)$ (still open) and $CW(434,256)$ (shown not to exist in the manuscript).
 
-There are a few new existence results in the table.  A paper of mine to appear gives a proper $CW(146,64)$ construction, and Sitjar recently gave
+There are a few new existence results in the table.  A paper of mine to appear gives a proper $CW(146,64)$ construction, and [Théo Nicolas Sitjar](https://doi.org/10.5281/zenodo.24429170) recently gave
 $CW(342,49)$, $CW(242,81)$, and $CW(729,81)$, also answering a question in the Arasu, Gordon and Zhang paper, showing that $CW(q^d-1,q^{d-1})$ exist for every prime power $q$ and odd $d \geq 3$.
 
 In the first table, $cm$ denotes the orders $n=cm$ with $n<1000$, $k \leq 19^2$, and $n\geq k$;
