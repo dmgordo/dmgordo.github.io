@@ -10,6 +10,12 @@
   url: "https://github.com/ceedot-rock/covering-94-13-5/tree/v3.0.0/geometry"
   result: "C(88, 13, 5) ≤ 79,710, C(94, 13, 5) ≤ 108,116"
 
+- date: "2026-12-17"
+  author: "Corey Ptaszenski"
+  link_text: "github"
+  url: "https://github.com/ceedot-rock/covering-94-13-5/tree/v3.0.0/geometry"
+  result: "C(88, 13, 5) ≤ 79,710, C(94, 13, 5) ≤ 108,116"
+
 - date: "2026-12-16"
   author: "James Sealtiel"
   link_text: "github"
