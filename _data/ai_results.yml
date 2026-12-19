@@ -21,3 +21,9 @@
   link_text: ""
   url: ""
   result: "No DS(703,325,150) or DS(910,405,180) in abelian groups"
+
+- date: "2026-12-10"
+  author: "Robert Zachary"
+  link_text: "github"
+  url: "https://github.com/curiosityz/math-coverings/"
+  result: "C(33,10,3)<=65"
