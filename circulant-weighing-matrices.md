@@ -47,6 +47,7 @@ $CW(182,144)$ (still open) and $CW(434,256)$ (shown not to exist in the manuscri
 
 There are a few new existence results in the table.  A paper of mine to appear gives a proper $CW(146,64)$ construction, and [Théo Nicolas Sitjar](https://doi.org/10.5281/zenodo.24429170) recently gave
 $CW(342,49)$, $CW(242,81)$, and $CW(729,81)$, also answering a question in the Arasu, Gordon and Zhang paper, showing that $CW(q^d-1,q^{d-1})$ exist for every prime power $q$ and odd $d \geq 3$.
+[Luis Barbier](https://github.com/luixbarbier-ship-it/frontier-circulant-matrices) showed that no $CW(182,144)$ exists.
 
 In the first table, $cm$ denotes the orders $n=cm$ with $n<1000$, $k \leq 19^2$, and $n\geq k$;
 for entries marked $^{\ast}$, the additional restrictions on $m$ appear in the
@@ -92,7 +93,7 @@ Restrictions in the last column apply in addition to $m \geq 1$ and $n\geq k$.
 | $10^2$ | $62m$ | $CW(31,25)$ |  |
 | $10^2$ | $66m$ | $CW(33,25)$ |  |
 | $10^2$ | $142m$ | $CW(71,25)$ |  |
-| $12^2$ | $182m$ | $CW(91,36)$ | $m=1$ open |
+| $12^2$ | $182m$ | $CW(91,36)$ | no $m=1$ (Luis Barbier) |
 | $12^2$ | $336m$ | $CW(7,4) \times CW(48m,36)$ | $\gcd(m,7)=1$ |
 | $14^2$ | $114m$ | $CW(57,49)$ |  |
 | $14^2$ | $174m$ | $CW(87,49)$ |  |
