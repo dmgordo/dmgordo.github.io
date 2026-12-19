@@ -15,3 +15,9 @@
   link_text: "github"
   url: "https://github.com/twentydollarai/c24-covering-design"
   result: "C(24,6,2)=22"
+
+- date: "2026-12-12"
+  author: "Arihant Bansal"
+  link_text: ""
+  url: ""
+  result: "No DS(703,325,150) or DS(910,405,180) in abelian groups"
