@@ -16,6 +16,12 @@
   url: "https://github.com/twentydollarai/c24-covering-design"
   result: "C(24,6,2)=22"
 
+- date: "2026-12-14"
+  author: "David Schneider"
+  link_text: "github"
+  url: "https://github.com/qedavid/solverz/tree/main/problems/signed-difference-sets"
+  result: "Numerous signed difference set results"
+
 - date: "2026-12-12"
   author: "Arihant Bansal"
   link_text: ""
