@@ -23,6 +23,12 @@
   result: "No DS(703,325,150) or DS(910,405,180) in abelian groups"
 
 - date: "2026-12-10"
+  author: "Josh Sims"
+  link_text: ""
+  url: ""
+  result: "No CW(182,100), CW(273,100) or CW(364,100)"
+
+- date: "2026-12-10"
   author: "Robert Zachary"
   link_text: "github"
   url: "https://github.com/curiosityz/math-coverings/"
