@@ -1,4 +1,10 @@
 - date: "2026-12-22"
+  author: "James Sealtiel"
+  link_text: "github"
+  url: "https://github.com/jamessmath/c26-covering-design"
+  result: "C(26,9,3)=39"
+
+- date: "2026-12-22"
   author: "David Ayuso Sánchez"
   link_text: "github"
   url: "https://github.com/davidayusosanchez-ops/covering-designs-genesis"
