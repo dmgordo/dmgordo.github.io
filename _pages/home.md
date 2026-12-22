@@ -3,7 +3,7 @@ layout: single
 permalink: /
 title: "Dan Gordon"
 author_profile: true
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 I am an emeritus researcher at the Center for Communications Research--La
