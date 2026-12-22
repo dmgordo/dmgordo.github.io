@@ -10,6 +10,12 @@
   url: "https://henryksobon300-code.github.io/my-work-henryk-sobon/research/covering-47/"
   result: "C(47,7,2)=54"
 
+- date: "2026-12-21"
+  author: "Addison Johnson"
+  link_text: "zenodo"
+  url: "https://doi.org/10.5281/zenodo.25434112"
+  result: "More results on CWs, signed and unsigned difference sets"
+
 - date: "2026-12-20"
   author: "Vlad George Iftode"
   link_text: "github"
@@ -87,12 +93,6 @@
   link_text: "hexagon"
   url: "https://hexagonmath.org/2612.01038v1"
   result: "No CW(155,100) and other pq orders"
-
-- date: "2026-12-04"
-  author: "Addison Johnson"
-  link_text: "zenodo"
-  url: "https://doi.org/10.5281/zenodo.25434112"
-  result: "More results on CWs, signed and unsigned difference sets"
 
 - date: "2026-12-04"
   author: "Lukas Kölsch"
