@@ -89,6 +89,12 @@
   result: "No CW(155,100) and other pq orders"
 
 - date: "2026-12-04"
+  author: "Addison Johnson"
+  link_text: "zenodo"
+  url: "https://doi.org/10.5281/zenodo.25434112"
+  result: "More results on CWs, signed and unsigned difference sets"
+
+- date: "2026-12-04"
   author: "Lukas Kölsch"
   link_text: "arXiv"
   url: "https://arxiv.org/pdf/2612.07668v1"
