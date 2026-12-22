@@ -1,4 +1,10 @@
 - date: "2026-12-22"
+  author: "David Ayuso Sánchez"
+  link_text: "github"
+  url: "https://github.com/davidayusosanchez-ops/covering-designs-genesis"
+  result: "C(v,5,3) improvements"
+
+- date: "2026-12-22"
   author: "Henryk Sobon"
   link_text: "link"
   url: "https://henryksobon300-code.github.io/my-work-henryk-sobon/research/covering-47/"
