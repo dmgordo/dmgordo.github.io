@@ -1,4 +1,10 @@
 - date: "2026-12-27"
+  author: "Ryan Burgess"
+  link_text: "github"
+  url: "https://github.com/YourAverageJ0e/Covering-design-records"
+  result: "New covering design upper bounds"
+
+- date: "2026-12-27"
   author: "Hugo Moriceau"
   link_text: "github"
   url: "https://github.com/Lastoneparis/covering-designs-derived"
