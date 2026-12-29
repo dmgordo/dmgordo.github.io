@@ -1,4 +1,10 @@
 - date: "2026-12-27"
+  author: "Hugo Moriceau"
+  link_text: "github"
+  url: "https://github.com/Lastoneparis/covering-designs-derived"
+  result: "New Covering design upper bounds"
+
+- date: "2026-12-27"
   author: "Luiz Bizzio"
   link_text: "link"
   url: "https://doi.org/10.5281/zenodo.25700344"
