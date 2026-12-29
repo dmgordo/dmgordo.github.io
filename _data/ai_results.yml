@@ -12,13 +12,13 @@
 
 - date: "2026-12-27"
   author: "Luiz Bizzio"
-  link_text: "link"
+  link_text: "zenodo"
   url: "https://doi.org/10.5281/zenodo.25700344"
   result: "New covering design lower bounds from finite planes"
 
 - date: "2026-12-23"
   author: "Michel de Messiers"
-  link_text: "link"
+  link_text: "zenodo"
   url: "https://zenodo.org/records/25573778"
   result: "New covering design upper bounds"
 
