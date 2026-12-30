@@ -22,6 +22,12 @@
   url: "https://doi.org/10.5281/zenodo.25700344"
   result: "New covering design lower bounds from finite planes"
 
+- date: "2026-12-25"
+  author: "Adrian Zilm"
+  link_text: "link"
+  url: "https://zenodo.org/records/25625788"
+  result: "New exact C(v,k,3)t"
+
 - date: "2026-12-23"
   author: "Michel de Messiers"
   link_text: "zenodo"
