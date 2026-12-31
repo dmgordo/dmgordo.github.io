@@ -82,6 +82,12 @@
   url: "https://github.com/twentydollarai/c24-covering-design"
   result: "C(24,6,2)=22"
 
+- date: "2026-12-15"
+  author: "Sameer Ahmed"
+  link_text: "github"
+  url: "https://github.com/codeNinja62/covering-design-records-repair"
+  result: "New covering design upper bounds"
+
 - date: "2026-12-14"
   author: "David Schneider"
   link_text: "github"
