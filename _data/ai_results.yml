@@ -5,6 +5,12 @@
   result: "New covering design upper bounds"
 
 - date: "2026-12-29"
+  author: "Vadym Korol"
+  link_text: "link"
+  url: "https://zenodo.org/records/25654452"
+  result: "Some exact covering numbers"
+
+- date: "2026-12-29"
   author: "Studio Quire"
   link_text: "github"
   url: "https://github.com/studio-quire/cw-multiplier-search"
