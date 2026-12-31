@@ -39,7 +39,7 @@ Papers are grouped by subject.
 
 [Coverings]({{ site.baseurl }}/papers/hcd.pdf), with Douglas Stinson. In *Handbook of Combinatorial Designs*, second edition (2007), pp. 365–372.
 
-[Asymptotically optimal covering designs](https://doi.org/10.1006/jcta.1996.0070), with Greg Kuperberg, Oren Patashnik, and Joel Spencer. *Journal of Combinatorial Theory, Series A* 75 (1996), 270–280.
+[Asymptotically optimal covering designs](https://doi.org/10.1006/jcta.1996.0077), with Greg Kuperberg, Oren Patashnik, and Joel Spencer. *Journal of Combinatorial Theory, Series A* 75 (1996), 270–280.
 
 [New constructions for covering designs](https://doi.org/10.1002/jcd.3180030404), with Greg Kuperberg and Oren Patashnik. *Journal of Combinatorial Designs* 3 (1995), 269–284.
 
